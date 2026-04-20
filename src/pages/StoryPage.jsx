@@ -15,7 +15,7 @@ const StoryPage = () => {
         </p>
         
         <a 
-          href="https://your-video-link.com" 
+          href="https://youtu.be/OW-U0q-VGwY" 
           target="_blank" 
           rel="noopener noreferrer"
           className="group relative px-8 py-4 bg-gradient-to-r from-rose-400 to-pink-500 
